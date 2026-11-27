@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1795795914 source:c:\users\hp\desktop\c++\task4\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+
